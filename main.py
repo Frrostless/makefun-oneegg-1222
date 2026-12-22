@@ -17,7 +17,7 @@ from pathlib import Path
 
 
 # The sentence for this version, written to entry.txt verbatim.
-TEXT = 'Soft-scramble one egg with a teaspoon of miso butter until just glossy, then spoon it over toast with black pepper — savory, silky, and far richer than one egg should taste.'
+TEXT = 'Fry one egg in a spoonful of chili crisp until the edges lace and crackle, then slide it over hot rice so the runny yolk and red oil become the sauce.'
 
 
 # One sentence needs only loose bounds.  They exist to fail loudly
